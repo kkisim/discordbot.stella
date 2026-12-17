@@ -11,3 +11,12 @@ node_modules/
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+.stella*.json
+.env.chzzk.local
+/live-preview.jpg
+/live-chat-preview.png
+.stella*.tmp
+/data/
+.env.*
+!.env.example

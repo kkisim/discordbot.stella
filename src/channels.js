@@ -1,0 +1,17 @@
+﻿module.exports = [
+  {"name":"시라유키 히나","id":"b044e3a3b9259246bc92e863e7d3f3b8","slug":"hina","birthday":"01-05","debut":"2023-06-10","x":"Shirayukihina_","youtube":"UC1afpiIuBDcjYlmruAa0HiA"},
+  {"name":"강지","id":"b5ed5db484d04faf4d150aedd362f34b","slug":null,"birthday":"11-15","debut":"2012-11-27","x":"GANGZIIII","youtube":"UCIVFv8AiQLqM9oLHTixrNYw"},
+  {"name":"하나코 나나","id":"4d812b586ff63f8a2946e64fa860bbf5","slug":"nana","birthday":"08-07","debut":"2024-05-19","x":"HanakoNana_","youtube":"UCcA21_PzN1EhNe7xS4MJGsQ"},
+  {"name":"유즈하 리코","id":"8fd39bb8de623317de90654718638b10","slug":"riko","birthday":"04-13","debut":"2024-05-19","x":"YuzuhaRiko","youtube":"UCj0c1jUr91dTetIQP2pFeLA"},
+  {"name":"텐코 시부키","id":"64d76089fba26b180d9c9e48a32600d9","slug":"shibuki","birthday":"03-21","debut":"2024-05-18","x":"TenkoShibuki","youtube":"UCYxLMfeX1CbMBll9MsGlzmw"},
+  {"name":"아오쿠모 린","id":"516937b5f85cbf2249ce31b0ad046b0f","slug":"rin","birthday":"05-03","debut":"2024-05-18","x":"AokumoRin","youtube":"UCQmcltnre6aG9SkDRYZqFIg"},
+  {"name":"아카네 리제","id":"4325b1d5bbc321fad3042306646e2e50","slug":"lize","birthday":"10-01","debut":"2023-06-11","x":"AkaneLize","youtube":"UC7-m6jQLinZQWIbwm9W-1iw"},
+  {"name":"아야츠노 유니","id":"45e71a76e949e16a34764deb962f9d9f","slug":"yuni","birthday":"05-21","debut":"2023-01-08","x":"AyatsunoYuni","youtube":"UClbYIn9LDbbFZ9w2shX3K0g"},
+  {"name":"사키하네 후야","id":"36ddb9bb4f17593b60f1b63cec86611d","slug":"huya","birthday":"07-07","debut":"2025-09-20","x":"SakihaneHuya","youtube":"UC0YQnenKBCu5sGb7H61n6HA"},
+  {"name":"아라하시 타비","id":"a6c4ddb09cdb160478996007bff35296","slug":"tabi","birthday":"09-07","debut":"2023-06-11","x":"ArahashiTabi","youtube":"UCAHVQ44O81aehLWfy9O6Elw"},
+  {"name":"네네코 마시로","id":"4515b179f86b67b4981e16190817c580","slug":"mashiro","birthday":"02-22","debut":"2023-06-10","x":"NenekoMashiro","youtube":"UC_eeSpMBz8PG4ssdBPnP07g"},
+  {"name":"하나요 히요리","id":"49d2c3cf8f0b2843d934ec15e82bb54c","slug":"hiyori","birthday":"03-31","debut":"2026-10-18","x":"hanayohiyori","youtube":"UCHAr9pWGS30akL4MQCQT4uQ"},
+  {"name":"토키노 메리","id":"792acf9ca28b42918710327e14b06b68","slug":"mary","birthday":"06-13","debut":"2026-10-18","x":"TokinoMary","youtube":"UCGSt1yNG5l-jpYRLpJ5oNtA"},
+  {"name":"코가네 랑","id":"c657aa3592260a2b59669a72ec151936","slug":"rang","birthday":"08-22","debut":"2026-10-17","x":"Coganerang","youtube":"UCQ6LlsI7Bbj2yhSqLMI1gGA"},
+  {"name":"시즈키 토아","id":"2299fad4bebb504b0978e1ec08b2f7d3","slug":"toa","birthday":"11-22","debut":"2026-10-17","x":"Shizukitoa_","youtube":"UClcSEuDF_g_6g4snw_nAavw"},
+];
